@@ -46,6 +46,11 @@ Abaixo está o detalhamento de todas as operações realizadas em sequência pel
 - Este comando submeteu um script nativo de `PyQGIS` que adidionou uma camada Raster de servidor de blocos ("XYZ Tiles") apontando para o Google Maps Satellite (`https://mt1.google.com/vt/...`).
 - O código fez com que a imagem de fundo aparecesse abaixo das camadas vetoriais.
 
+### 8. Extração de Centróides
+- Escrito e executado um novo script (`06_gerar_centroides.py`) capaz de iterar pela geometria dividida (`limites2_utm.shp`).
+- Cálculo do centróide (ponto médio) de cada uma das 4 áreas recém geradas usando as primitivas do `geopandas`.
+- Exportação para um shapefile de pontos separado (`centroides_utm.shp`) e carregamento como nova camada de destaque no QGIS.
+
 ## 🛠️ Tecnologias Envolvidas
 - **QGIS & PyQGIS**
 - **Model Context Protocol (MCP)** via Plugin do QGIS (`nkarasiak/qgis-mcp`).
